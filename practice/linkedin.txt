@@ -1,0 +1,3 @@
+العنوان: SRE toolkit: SLIs, error budgets and burn-rate alerts
+الوصف: A small library that turns request counts into SLO checks, error budgets and burn-rate alerts, with a postmortem template.
+المهارات: SRE, DevOps, Observability, Reliability Engineering, Python

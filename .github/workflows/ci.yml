@@ -7,16 +7,20 @@ on:
   workflow_dispatch:
 
 jobs:
-  test:
+  verify:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Unit tests
-        run: python -m unittest discover -s tests -v
-      - name: Run against the shipped data
-        run: python src/slo.py || true
-      - name: The badge record must be complete
+      - name: Badge record
         run: python -c "import json;d=json.load(open('badge/badge.json'));assert d['credly_url'].startswith('https://www.credly.com/badges/');assert d['issuer']=='The Linux Foundation';print('badge record ok')"
+      - name: SLO tool tests
+        run: python -m unittest discover -s tests -v
+      - name: SLO tool on the shipped data
+        run: python src/slo.py || true
+      - name: Practice package tests
+        run: python -m unittest discover -s practice -v
+      - name: Practice package on its own sample
+        run: python practice/slo.py || true
