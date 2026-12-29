@@ -10,3 +10,12 @@
 | Skills on LinkedIn | **not done here** | suggested: DevOps, Site Reliability Engineering, Kubernetes, CI/CD, Observability |
 
 The course itself is theory plus this one practical piece. Nothing here claims a lab environment, a cluster, or a deployment that did not happen.
+
+## Mastery
+
+| level | state | evidence |
+| --- | --- | --- |
+| Uploaded | done | this repository: badge record and the SLO tool |
+| Explained | done | the README explains the error budget and the burn rate with the real output on 28 days of data |
+| Practiced | done | `src/slo.py` runs on a real file and exits non-zero when the budget is gone |
+| Mastered | **not claimed** | would need the tool pointed at a real service's metrics and a decision actually changed by it |
