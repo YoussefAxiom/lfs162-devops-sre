@@ -78,3 +78,9 @@ python3 -m unittest discover -s tests    # ٩ اختبارات
 - الـSLO عملية طرح مش شعار: المسموح ناقص المستهلك = رقم، والرقم ده ممكن يبقى سالب.
 - معدل الحرق هو الجزء اللي الناس بتسيبه. الشهر هنا بينتهي بـ99.890% مقابل هدف 99.9%، وده شكله "قريب جدًا" وهو فعليًا "الميزانية خلصت".
 - نفس البيانات بتحكي قصة مختلفة على هدف مختلف: السكربت بياخد `--target` لأن الـSLO قرار مش خاصية في الترافيك.
+
+## Interview question
+
+**An error budget is 0.1% of a month. Why is that a better alarm than a latency threshold?**
+
+Because it is a statement about what the user loses, not about what one machine did. A latency threshold fires on a single slow request; an error budget burns only when the failure rate exceeds what the SLO allows, and the burn rate says how fast you are spending it. That is what turns "the graph looks bad" into "at this rate the budget is gone in four days", which is a decision.
