@@ -17,5 +17,5 @@ The course itself is theory plus this one practical piece. Nothing here claims a
 | --- | --- | --- |
 | Uploaded | done | this repository: badge record and the SLO tool |
 | Explained | done | the README explains the error budget and the burn rate with the real output on 28 days of data |
-| Practiced | done | `src/slo.py` runs on a real file and exits non-zero when the budget is gone |
-| Mastered | **not claimed** | would need the tool pointed at a real service's metrics and a decision actually changed by it |
+| Practiced | **not recorded** | the rule is that this level needs Youssef to have solved an exercise himself; nothing stored here is evidence of that |
+| Mastered | **not recorded** | needs evidence beyond the level above, and the cell stays empty without it |
